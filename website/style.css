@@ -1,0 +1,296 @@
+:root {
+    --font: "open sans", serif;
+    --text: #0f172a;
+    --font-headings: "playfair Display", sans-serif;
+    --heading-color: rgb(88, 80, 6);
+    --bg-color: rgba(81, 81, 74, 0.131);
+    --btn-color: rgb(255, 140, 0);
+    --hover-color: rgb(232, 112, 112);
+    --shadow: 0 12px 30px rgba(15, 23, 42, 0.06);
+    --border: #e2e8f0;
+}
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+}
+
+body {
+    font-family: var(--font);
+    background: var(--bg-color);
+    color: var(--text);
+    line-height: 1.4;
+}
+
+.container {
+    padding: clamp(0.75rem, 4vw, 1.25rem);
+    margin: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-headings);
+    color: var(--heading-color);
+}
+
+.main-header {
+  background-color: #ffffff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  font-family: var(--font-headings);
+}
+
+.navbar {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+
+/* Logo Styling */
+#logo {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: #a95e08; /* Clean medical blue */
+  text-decoration: none;
+  letter-spacing: -0.5px;
+}
+
+/* Navigation Links (Desktop) */
+.navbar-ul {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+}
+
+.navbar-ul a {
+  text-decoration: none;
+  color: #334155;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.navbar-ul a:hover {
+  color: var(--btn-color);
+}
+
+/* Contact Button */
+.contact-btn {
+  background-color: var(--btn-color);
+  color: #ffffff;
+  border: none;
+  padding: 0.65rem 1.4rem;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.contact-btn:hover {
+  background-color: #0369a1;
+}
+
+/* Hide Checkbox & Hamburger on Desktop */
+.menu-checkbox,
+.menu-toggle {
+  display: none;
+}
+
+
+
+main{
+  margin: 2rem;
+  padding: 0.5rem;
+
+}
+
+
+.hero-para{
+  max-width: 600px;
+  font-size: 200;
+  padding: 1rem;
+  margin-top: 1rem;
+  padding-left: 0;
+  color: rgb(85, 83, 83);
+}
+
+.hero-span-img{
+  width: 50px;
+  height: auto;
+  border-radius: 10px;
+
+}
+
+.hero-section {
+  display: flex;
+  justify-content: space-between;
+  
+}
+
+.hero-right {
+  flex-wrap: wrap;
+  padding: 0.12rem;
+  margin: 0;
+  width: 100%;
+}
+
+h1{
+  font-size: clamp(2rem, 1.5rem + 2.5vw, 3.5rem);
+  line-height: 1.4;
+}
+
+h2{
+  font-size: clamp(1.75rem, 1.4rem + 1.74vw, 2.75rem);
+}
+
+.hero-left {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  grid-template-rows: repeat(12, 1fr);
+  max-width: 400px; 
+}
+
+.hero-left-img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 12px; 
+}
+
+
+/* Female doctor (Bottom-right layer) */
+#bottom-img-1 {
+  grid-column: 1/ 10; 
+  grid-row: 4 / 13;    
+  z-index: 1;         
+}
+
+/* Male doctor (Top-left layer) */
+#top-img-2 {
+  grid-column: 6/ 13;  
+  grid-row: 1 / 9;     
+  z-index: 2;          
+  border: 1px solid var(--border); 
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15); 
+}
+
+
+
+
+/* Mobile Responsive Styles (Covers 425px & 375px) */
+@media (max-width: 768px) {
+  .navbar {
+    flex-wrap: wrap;
+    padding: 0.9rem 1.25rem; /* Tighter side padding for mobile */
+  }
+
+  #logo {
+    font-size: 1.4rem;
+  }
+
+  /* Show Hamburger Icon */
+  .menu-toggle {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    cursor: pointer;
+    padding: 4px;
+  }
+
+  .menu-toggle span {
+    width: 24px;
+    height: 3px;
+    background-color: #334155;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+  }
+
+  /* Hide Menu & Button by Default on Mobile */
+  .navbar-ul,
+  .contact-btn {
+    display: none;
+    width: 100%;
+  }
+
+  /* Stack Links Vertically When Toggled */
+  .menu-checkbox:checked ~ .navbar-ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.1rem;
+    padding: 1.25rem 0 0.75rem;
+    border-top: 1px solid #f1f5f9;
+    margin-top: 0.9rem;
+  }
+
+  .menu-checkbox:checked ~ .contact-btn {
+    display: block;
+    margin-top: 0.5rem;
+    text-align: center;
+  }
+
+  /* Animate Hamburger into an 'X' */
+  .menu-checkbox:checked + .menu-toggle span:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+  }
+  .menu-checkbox:checked + .menu-toggle span:nth-child(2) {
+    opacity: 0;
+  }
+  .menu-checkbox:checked + .menu-toggle span:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+  }
+
+ section.hero-section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3rem;
+}
+
+.hero-left, .hero-right {
+  flex: 1 0 100%;
+}
+
+  
+}
+
+/* Extra Small Mobile Adjustment (320px) */
+@media (max-width: 340px) {
+  .navbar {
+    padding: 0.75rem 0.9rem; /* Prevents horizontal overflow at 320px */
+  }
+
+ 
+  #logo {
+    font-size: 1.25rem;
+  }
+
+  .menu-toggle span {
+    width: 22px;
+  }
+
+  .contact-btn {
+    padding: 0.55rem 1rem;
+    font-size: 0.9rem;
+  }
+
+}

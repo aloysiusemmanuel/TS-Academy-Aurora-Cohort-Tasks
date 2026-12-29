@@ -4,233 +4,246 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="A Meeting a doctor application">
+    <meta name="description" content="A Meeting a Doctor website">
     <meta name="author" content="Aloysius Emmanuel">
     <link rel="icon" href="images/doctor.jpg" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
     <title>DoctMeet</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
+    <div class="container">
     <!-- Header -->
-    <header>
-        <div class="logo">Doct<span class="logo-span">Meet</span></div>
-        <nav class="navbar">
-            <ul class="navbar-ul">
-                <li><a href="#">Home</a></li>
-                <li><a href="#">Doctors</a></li>
-                <li><a href="#">Products</a></li>
-                <li><a href="#">Pricing</a></li>
-            </ul>
-            <button type="button" class="contact-btn">Contact</button>
-        </nav>
-    </header>
-    <hr>
+            <header class="main-header">
+                <nav class="navbar">
+                   <a href="#" id="logo">DoctMeet</a>
 
-    <!-- Main Section -->
+                    <input class="menu-checkbox" type="checkbox" id="menu-toggle">
+                    <label class="menu-toggle" for="menu-toggle" aria-label="Toggle navigation menu">
+                    <span></span><span></span><span></span>
+                    </label>
 
-    <main>
-        <!-- Hero Section -->
-        <section class="hero-section">
-            <div class="hero-right">
-                <h1>
-                    YOUR <span><img src="images/doctor.jpg" alt="doctors communicating" width="50" height="50"
-                            style="border-radius:50%;"></span>PATH TO HEALTH & HAPPINESS!
-                </h1>
+                    <ul class="navbar-ul">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Doctors</a></li>
+                        <li><a href="#">Products</a></li>
+                        <li><a href="#">Pricing</a></li>
+                    </ul>
 
-                <p class="hero-para">
-                    This involves detailing the signs and symptoms a patient experiences,
-                    such as coughing, fever, fatigue.
-                </p>
+                    <button type="button" class="contact-btn">Contact</button>
+                </nav>
+            </header>
+         
 
-                <a href="#" class="hero-btn">EXPLORE THE APP</a>
+            <!-- Main Section -->
+
+            <main>
+                <!-- Hero Section -->
+                <section class="hero-section">
+                    <div class="hero-right">
+                        <h1>
+                            YOUR <span><img src="images/doctor.jpg" alt="doctors communicating" class="hero-span-img"></span>PATH TO HEALTH & HAPPINESS!
+                        </h1>
+
+                        <p class="hero-para">
+                            This involves detailing the signs and symptoms a patient experiences,
+                            such as coughing, fever, fatigue.
+
+                            This involves detailing the signs and symptoms a patient experiences,
+                            such as coughing, fever, fatigue.
+                        </p>
+
+                        <a href="#" class="hero-btn">EXPLORE THE APP</a>
+                    </div>
+
+                    <div class="hero-left">
+                        <img src="images/nurse.png" alt="female-doctor" class="hero-left-img" id="bottom-img-1">
+                        <img src="images/health-plan.jpg" alt="man doctor" class="hero-left-img" id="top-img-2">
+                    </div>
+                </section>
+
+                <!-- Featured Card -->
+
+                <section class="featured-card">
+
+                    <!-- First Class -->
+
+                    <ul class="cards">
+                        <li class="card-item">
+                            <article class="card">
+                                <header class="card-header">
+                                    <h2 class="card-heading">
+                                        Join Community
+                                    </h2>
+                                    <img src="images/community.svg" alt="" class="card-icons">
+                                </header>
+
+                                <p class="card-para">
+                                    Healthy Habits Today, for a healthier tommorrow.
+                                </p>
+
+                                <figure class="card-figure">
+                                    <img src="images/join-community.jpg" alt="" class="card-img">
+                                    <figcaption class="card-caption">
+                                        Organic Active Users
+                                    </figcaption>
+                                </figure>
+                            </article>
+                        </li>
+                    </ul>
+
+                    <!-- Second Card -->
+
+                    <ul class="cards">
+                        <li class="card-item">
+                            <article class="card">
+                                <header class="card-header">
+                                    <h2 class="card-heading">
+                                        Instant Service
+                                    </h2>
+                                    <img src="images/instant-service.svg" alt="" class="card-icons">
+                                </header>
+
+                                <p class="card-para">
+                                    Good health enbles individuals to fulfill their potential, pursue their life.
+                                </p>
+
+                                <figure class="card-figure">
+                                    <img src="images/instant-service.jpg" alt="" class="card-img">
+                                    <figcaption class="card-caption">
+                                        Organic Active Users
+                                    </figcaption>
+                                </figure>
+                            </article>
+                        </li>
+                    </ul>
+
+                    <!-- Third Card -->
+
+                    <ul class="cards">
+                        <li class="card-item">
+                            <article class="card">
+                                <header class="card-header">
+                                    <h2 class="card-heading">
+                                        Choose A Plan
+                                    </h2>
+                                    <img src="images/health-plan.svg" alt="" class="card-icons">
+                                </header>
+
+                                <p class="card-para">
+                                    Good Health Enables Individual to live long.
+                                    <hr>
+                                    Health is not a static state but a process
+                                </p>
+
+                                <figure class="card-figure">
+                                    <img src="images/health-plan.jpg" alt="" class="card-img">
+                                    <figcaption class="card-caption">
+                                        Organic Active Users
+                                    </figcaption>
+                                </figure>
+                            </article>
+                        </li>
+                    </ul>
+                </section>
+
+            </main>
+
+            <!-- Footer -->
+
+        <footer class="footer-card">
+            <!-- Top Decorative Lines -->
+            <div class="top-lines" aria-hidden="true">
+            <div class="top-lines-left"></div>
+            <div class="top-lines-mid"></div>
+            <div class="top-lines-right"></div>
             </div>
 
-            <div class="hero-left">
-                <img src="images/nurse.png" alt="man-web">
-                <img src="images/health-plan.jpg" alt="">
+            <!-- Main Footer Content -->
+            <div class="footer-main">
+            <!-- Brand Info -->
+                <section>
+                    <h2 class="brand-title">DoctMeet</h2>
+                    <p class="brand-desc">Your trusted partner for modern healthcare and everyday wellness.</p>
+                    
+                    <ul class="social-links">
+                        <li>
+                            <a href="#" class="social-btn" aria-label="Twitter">
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="social-btn" aria-label="LinkedIn">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="social-btn" aria-label="Facebook">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="social-btn" aria-label="Instagram">
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                            </a>
+                        </li>
+                    </ul>
+                </section>
+
+            <!-- Navigation Links -->
+            <nav class="footer-nav" aria-label="Footer Navigation">
+                <section class="nav-col" aria-labelledby="nav-company">
+                    <h3 id="nav-company">Company</h3>
+                    <ul>
+                        <li><a href="#" class="active">Home</a></li>
+                        <li><a href="#">Doctors</a></li>
+                        <li><a href="#">Products</a></li>
+                        <li><a href="#">Pricing</a></li>
+                    </ul>
+                    </section>
+                    <section class="nav-col">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="#">Instant Service</a></li>
+                        <li><a href="#">Community</a></li>
+                        <li><a href="#">Choose Plan</a></li>
+                        <li><a href="#">Live Chat</a></li>
+                    </ul>
+                    </section>
+                    <section class="nav-col">
+                    <h3>Support</h3>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </section>
+            </nav>
+
+            <!-- Newsletter Card -->
+            <aside class="newsletter-card">
+                <h3>Stay Updated</h3>
+                <p>Subscribe for healthcare insights &amp; updates.</p>
+                <form class="newsletter-form">
+                <input type="email" class="newsletter-input" placeholder="Enter your email" required>
+                <button type="submit" class="newsletter-btn">
+                    Subscribe
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                </button>
+                </form>
+            </aside>
             </div>
-        </section>
 
-        <!-- Featured Card -->
-
-        <section class="featured-card">
-
-            <!-- First Class -->
-
-            <ul class="cards">
-                <li class="card-item">
-                    <article class="card">
-                        <header class="card-header">
-                            <h2 class="card-heading">
-                                Join Community
-                            </h2>
-                            <img src="images/community.svg" alt="" class="card-icons">
-                        </header>
-
-                        <p class="card-para">
-                            Healthy Habits Today, for a healthier tommorrow.
-                        </p>
-
-                        <figure class="card-figure">
-                            <img src="images/join-community.jpg" alt="" class="card-img">
-                            <figcaption class="card-caption">
-                                Organic Active Users
-                            </figcaption>
-                        </figure>
-                    </article>
-                </li>
-            </ul>
-
-            <!-- Second Card -->
-
-            <ul class="cards">
-                <li class="card-item">
-                    <article class="card">
-                        <header class="card-header">
-                            <h2 class="card-heading">
-                                Instant Service
-                            </h2>
-                            <img src="images/instant-service.svg" alt="" class="card-icons">
-                        </header>
-
-                        <p class="card-para">
-                            Good health enbles individuals to fulfill their potential, pursue their life.
-                        </p>
-
-                        <figure class="card-figure">
-                            <img src="images/instant-service.jpg" alt="" class="card-img">
-                            <figcaption class="card-caption">
-                                Organic Active Users
-                            </figcaption>
-                        </figure>
-                    </article>
-                </li>
-            </ul>
-
-            <!-- Third Card -->
-
-            <ul class="cards">
-                <li class="card-item">
-                    <article class="card">
-                        <header class="card-header">
-                            <h2 class="card-heading">
-                                Choose A Plan
-                            </h2>
-                            <img src="images/health-plan.svg" alt="" class="card-icons">
-                        </header>
-
-                        <p class="card-para">
-                            Good Health Enables Individual to live long.
-                            <hr>
-                            Health is not a static state but a process
-                        </p>
-
-                        <figure class="card-figure">
-                            <img src="images/health-plan.jpg" alt="" class="card-img">
-                            <figcaption class="card-caption">
-                                Organic Active Users
-                            </figcaption>
-                        </figure>
-                    </article>
-                </li>
-            </ul>
-        </section>
-
-    </main>
-
-    <!-- Footer -->
-
-  <footer class="footer-card">
-    <!-- Top Decorative Lines -->
-    <div class="top-lines" aria-hidden="true">
-      <div class="top-lines-left"></div>
-      <div class="top-lines-mid"></div>
-      <div class="top-lines-right"></div>
+            <!-- Bottom Bar -->
+            <div class="footer-bottom">
+            <p class="copyright">&copy; 2026 DoctMeet. Designed by Aloysius Emmanuel All rights reserved.</p>
+            <div class="bottom-decor-line" aria-hidden="true"></div>
+            </div>
+        </footer>
     </div>
-
-    <!-- Main Footer Content -->
-    <div class="footer-main">
-      <!-- Brand Info -->
-        <section>
-             <h2 class="brand-title">Doctorala</h2>
-            <p class="brand-desc">Your trusted partner for modern healthcare and everyday wellness.</p>
-            
-            <ul class="social-links">
-                <li>
-                    <a href="#" class="social-btn" aria-label="Twitter">
-                        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
-                    </a>
-                </li>
-                <li>
-                    <a href="#" class="social-btn" aria-label="LinkedIn">
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
-                    </a>
-                </li>
-                <li>
-                    <a href="#" class="social-btn" aria-label="Facebook">
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
-                    </a>
-                </li>
-                <li>
-                    <a href="#" class="social-btn" aria-label="Instagram">
-                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
-                    </a>
-                </li>
-            </ul>
-        </section>
-
-      <!-- Navigation Links -->
-      <nav class="footer-nav" aria-label="Footer Navigation">
-          <section class="nav-col" aria-labelledby="nav-company">
-            <h3 id="nav-company">Company</h3>
-            <ul>
-                <li><a href="#" class="active">Home</a></li>
-                <li><a href="#">Doctors</a></li>
-                <li><a href="#">Products</a></li>
-                <li><a href="#">Pricing</a></li>
-            </ul>
-            </section>
-            <section class="nav-col">
-            <h3>Services</h3>
-            <ul>
-                <li><a href="#">Instant Service</a></li>
-                <li><a href="#">Community</a></li>
-                <li><a href="#">Choose Plan</a></li>
-                <li><a href="#">Live Chat</a></li>
-            </ul>
-            </section>
-            <section class="nav-col">
-            <h3>Support</h3>
-            <ul>
-                <li><a href="#">Help Center</a></li>
-                <li><a href="#">Privacy Policy</a></li>
-                <li><a href="#">Terms of Service</a></li>
-                <li><a href="#">Contact Us</a></li>
-            </ul>
-          </section>
-      </nav>
-
-      <!-- Newsletter Card -->
-      <aside class="newsletter-card">
-        <h3>Stay Updated</h3>
-        <p>Subscribe for healthcare insights &amp; updates.</p>
-        <form class="newsletter-form">
-          <input type="email" class="newsletter-input" placeholder="Enter your email" required>
-          <button type="submit" class="newsletter-btn">
-            Subscribe
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-          </button>
-        </form>
-    </aside>
-    </div>
-
-    <!-- Bottom Bar -->
-    <div class="footer-bottom">
-      <p class="copyright">&copy; 2026 Doctorala. All rights reserved.</p>
-      <div class="bottom-decor-line" aria-hidden="true"></div>
-    </div>
-  </footer>
 </body>
-
 </html>
