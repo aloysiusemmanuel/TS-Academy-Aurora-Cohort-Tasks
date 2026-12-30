@@ -1,13 +1,15 @@
 :root {
-    --font: "open sans", serif;
+    --font: "Lora", serif;
     --text: #0f172a;
-    --font-headings: "playfair Display", sans-serif;
+    --font-headings: "Montserrat", "Lora";
     --heading-color: rgb(88, 80, 6);
     --bg-color: rgba(81, 81, 74, 0.131);
     --btn-color: rgb(255, 140, 0);
-    --hover-color: rgb(232, 112, 112);
+    --hover-color: #064f76e6;
     --shadow: 0 12px 30px rgba(15, 23, 42, 0.06);
-    --border: #e2e8f0;
+    --border: #c3c1bc;
+    --btn-text-size: 0.95rem;
+    --btn-text-color: #ffffff;
 }
 
 
@@ -16,6 +18,8 @@
     margin: 0;
     padding: 0;
 }
+
+
 
 html {
     scroll-behavior: smooth;
@@ -69,7 +73,7 @@ img {
 #logo {
   font-size: 1.8rem;
   font-weight: 800;
-  color: #a95e08; /* Clean medical blue */
+  color: #a95e08; 
   text-decoration: none;
   letter-spacing: -0.5px;
 }
@@ -115,26 +119,24 @@ img {
   display: none;
 }
 
-
-
 main{
   margin: 2rem;
   padding: 0.5rem;
 
 }
 
-
 .hero-para{
-  max-width: 600px;
-  font-size: 200;
+  max-width: 60rem;
+  font-size: 1.2rem;
   padding: 1rem;
   margin-top: 1rem;
+  margin-bottom: 1rem;
   padding-left: 0;
   color: rgb(85, 83, 83);
 }
 
 .hero-span-img{
-  width: 50px;
+  width: 5rem;
   height: auto;
   border-radius: 10px;
 
@@ -143,6 +145,8 @@ main{
 .hero-section {
   display: flex;
   justify-content: space-between;
+  border-bottom: 4px solid var(--border);
+  margin-bottom: 4rem;
   
 }
 
@@ -166,13 +170,14 @@ h2{
   display: grid;
   grid-template-columns: repeat(12, 1fr);
   grid-template-rows: repeat(12, 1fr);
-  max-width: 400px; 
+  max-width: 40rem; 
 }
 
 .hero-left-img {
   width: 100%;
   height: auto;
   object-fit: cover;
+  border: none;
   border-radius: 12px; 
 }
 
@@ -189,8 +194,126 @@ h2{
   grid-column: 6/ 13;  
   grid-row: 1 / 9;     
   z-index: 2;          
-  border: 1px solid var(--border); 
+  border: none; 
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15); 
+}
+
+.hero-btn{
+  text-decoration: none;
+  font-family: var(--font-headings);
+  font-weight: 600;
+  background-color: var(--btn-color);
+  padding: 0.55rem 0.8rem;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+}
+
+.hero-btn:hover{
+  background-color: var(--hover-color);
+}
+
+.featured-card {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem;
+  display: grid;
+  /* Prevents horizontal overflow on screens smaller than 280px */
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 1.5rem;
+}
+
+.cards{
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  
+}
+
+/* Make list items stretch so all cards match in height */
+.card-item {
+  display: flex;
+  width: 100%;
+}
+
+/* Individual Card Styling */
+.card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 6px -1px rgba(83, 69, 69, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 15px -3px rgba(23, 22, 22, 0.1);
+}
+
+/* Card Header (Title + Icon) */
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.card-heading {
+  font-size: 1.25rem;
+  margin: 0;
+  color: #1e293b;
+}
+
+.card-icons {
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+}
+
+/* Card Text */
+.card-para {
+  color: #475569;
+  line-height: 1.5;
+  margin: 0 0 1.5rem 0;
+}
+
+.card-para p {
+  margin: 0;
+}
+
+.card-divider {
+  border: 0;
+  border-top: 1px solid #e2e8f0;
+  margin: 0.75rem 0;
+}
+
+/* Card Image & Caption */
+.card-figure {
+  /* Pushes the image to the bottom so all card images align */
+  margin: auto 0 0 0; 
+}
+
+.card-img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover; 
+  border-radius: 20px;
+  display: block;
+}
+
+.card-caption {
+  font-size: 0.85rem;
+  color: #64748b;
+  margin-top: 0.5rem;
+  text-align: center;
 }
 
 
@@ -293,4 +416,9 @@ h2{
     font-size: 0.9rem;
   }
 
+  
+
+
 }
+
+
